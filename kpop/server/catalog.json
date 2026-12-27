@@ -1,0 +1,3 @@
+{"artists":[{"id":1,"name":"A Artist","group":false},{"id":2,"name":"B Group","group":true}],
+"songs":[{"id":1,"title":"Server song 1","artist":"A Artist","artistId":1,"lang":"Korean","drama":null,"views":10,"date":"Sun Dec 27 2026","lyrics":"First line\nSecond line"},
+{"id":2,"title":"Server song 2","artist":"B Group","artistId":2,"lang":"English","drama":"Sample drama","views":5,"date":"Sun Dec 27 2026","lyrics":"First line\nSecond line"}]}
