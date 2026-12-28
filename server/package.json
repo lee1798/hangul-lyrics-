@@ -1,0 +1,1 @@
+{ "name": "kpop-server", "type": "module", "scripts": { "start": "node index.js" }, "dependencies": { "express": "^5", "cors": "^2" } }
